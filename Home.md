@@ -1,8 +1,8 @@
-Welcome to the MyWeb-Open-Source-Blog wiki!
+**Welcome to the MyWeb-Open-Source-Blog wiki!**
 
-Hello friends,
+**Hello friends,**
 
-DEMO: http://fatihyazici.kim
+**DEMO: http://fatihyazici.kim**
 
 I'm Fatih YAZICI, .Net software developer. I developing this open source personel blog, four month ago and finished.
 
@@ -10,7 +10,7 @@ I publishing project code.
 
 Project Details
 
-MWOSB, a Asp.net MVC, SQLServer, Entity Framework, Linq project.
+**MWOSB, a Asp.net MVC, SQLServer, Entity Framework, Linq project.**
 
 This project the open source
 
