@@ -10,6 +10,8 @@ I publishing project code.
 
 Project Details
 
-Asp.net MVC, SQLServer, Entity Framework, Linq
+MWOSB, a Asp.net MVC, SQLServer, Entity Framework, Linq project.
+
+This project the open source
 
 As design used to bootstrap css. For design thank you Teoman Tuncer, Yusuf Bakır and Enes Aktas.
